@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scents | Freya Joan</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="scents">
+  <header class="site-header">
+    <a class="brand-mark" href="index.html">Freya Joan</a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="story.html">Story</a>
+      <a class="active" href="scents.html">Scents</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-section collection-page">
+      <div class="section-heading reveal-on-scroll">
+        <p class="eyebrow centered-line">The Collection</p>
+        <h1>Essence of <span>Intent</span></h1>
+        <p>Each scent carries a different emotional purpose. Click a product to reveal its full identity.</p>
+      </div>
+
+      <div class="product-grid">
+        <article class="product-card reveal-on-scroll">
+          <img src="images/peach-brave.jpg" alt="Peach Brave perfume with peaches">
+          <div class="product-title-row"><h2>Peach Brave</h2><p class="tag">Confidence</p></div>
+          <p>The original elixir. Ripe peach, spiced oak moss, and soft defiance for moments when the world demands you to be seen.</p>
+          <button class="text-link product-detail-btn" type="button" data-scent="peach">View details →</button>
+        </article>
+        <article class="product-card reveal-on-scroll">
+          <img src="images/pear-charm.jpg" alt="Pear Charm perfume with pears">
+          <div class="product-title-row"><h2>Pear Charm</h2><p class="tag">Attraction</p></div>
+          <p>Crisp orchard pear against warm amber and delicate petals. A magnetic force wrapped in dangerous softness.</p>
+          <button class="text-link product-detail-btn" type="button" data-scent="pear">View details →</button>
+        </article>
+        <article class="product-card reveal-on-scroll">
+          <img src="images/lime-boost.jpg" alt="Lime Boost perfume with limes">
+          <div class="product-title-row"><h2>Lime Boost</h2><p class="tag">Inner Self</p></div>
+          <p>Electric lime zest cutting through vanilla smoke. The moment of clarity before everything changes.</p>
+          <button class="text-link product-detail-btn" type="button" data-scent="lime">View details →</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="quiz-section reveal-on-scroll" aria-labelledby="quiz-title">
+      <div class="quiz-copy">
+        <p class="eyebrow left-line">Scent Matcher</p>
+        <h2 id="quiz-title">Which scent fits your state of mind?</h2>
+        <p>Choose the feeling closest to you and the page will suggest one scent.</p>
+      </div>
+      <div class="quiz-options">
+        <button type="button" class="quiz-choice" data-result="peach">I need courage</button>
+        <button type="button" class="quiz-choice" data-result="pear">I want softness and charm</button>
+        <button type="button" class="quiz-choice" data-result="lime">I need clarity</button>
+      </div>
+      <p class="quiz-result" aria-live="polite">Your recommendation will appear here.</p>
+    </section>
+  </main>
+
+  <div class="modal" id="product-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-content">
+      <button class="modal-close" type="button" aria-label="Close product details">×</button>
+      <p class="eyebrow">Freya Joan</p>
+      <h2 id="modal-title">Product title</h2>
+      <p id="modal-description">Product description</p>
+      <ul id="modal-notes"></ul>
+    </div>
+  </div>
+
+  <footer class="site-footer simple-footer">
+    <p>Three perfumes. Three forms of transformation.</p>
+    <a class="text-link" href="about.html">Continue to About →</a>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
